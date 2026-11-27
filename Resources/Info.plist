@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>XenericNotch</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.xeneric.NotchIsland</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>New Frame</string>
+    <key>CFBundleDisplayName</key>
+    <string>New Frame</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <false/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSCalendarsUsageDescription</key>
+    <string>New Frame reads your MacBook calendar to show Today's schedule and pre-meeting reminders in the notch.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>New Frame reads your MacBook calendar to show Today's schedule and pre-meeting reminders in the notch.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>New Frame reads and completes your Apple Reminders right from the Today view in the notch.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>New Frame reads and completes your Apple Reminders right from the Today view in the notch.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>New Frame uses the microphone for Voice commands and Clap-to-Wake triggers.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>New Frame uses speech recognition to transcribe your voice prompts in Ask &amp; Talk.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>New Frame communicates with Apple Music, Spotify, and your MacBook audio/media controls to display Now Playing.</string>
+</dict>
+</plist>
